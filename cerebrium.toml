@@ -1,0 +1,23 @@
+[cerebrium.deployment]
+name = "instagram-reset-bot"
+python_version = "3.11"
+include = ["./*", "telegram_bot.py", "requirements.txt", "main.py"]
+exclude = ["*.pyc", "__pycache__", ".git", ".env"]
+
+[cerebrium.hardware]
+cpu = 1
+memory = 1.0
+compute = "CPU"
+
+[cerebrium.scaling]
+min_replicas = 1
+max_replicas = 1
+cooldown = 60
+
+[cerebrium.env]
+TELEGRAM_BOT_TOKEN = "8313843835:AAFEMpVUU1cDoMoilr0zIhHp2EntpzrVY7I"
+# Optional: Add these if you're using force join
+FORCE_CHANNEL_ID = "-1002346252889"
+FORCE_GROUP_ID = "-1002987857677"
+FORCE_CHANNEL_INVITE_LINK = "https://t.me/+zGbzFTa1fXk2NTQ1"
+FORCE_GROUP_INVITE_LINK = "https://t.me/+uARpcl6AXKBlM2M1"
